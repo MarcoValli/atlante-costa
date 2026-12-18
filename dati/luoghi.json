@@ -350,6 +350,41 @@
           "file": "illustrazioni/hollowmere.png",
           "titolo": "Il villaggio sul lago",
           "alt": "Case di legno su palafitte e pontili su un lago nebbioso tra colline di conifere; a sinistra una cava di pietra chiara, a destra una capanna isolata con le pareti dipinte."
+        },
+        {
+          "file": "illustrazioni/hollowmere-il-villaggio-sul-lago.jpg",
+          "titolo": "Hollowmere dal dosso",
+          "alt": "Il villaggio su palafitte visto dalla strada del lago, con la nebbia sull'acqua e la cava sulla collina."
+        },
+        {
+          "file": "illustrazioni/hollowmere-la-mappa-di-hollowmere.jpg",
+          "titolo": "Hollowmere dall'alto",
+          "alt": "Veduta dall'alto del villaggio: le case lungo la riva, i pontili e la cava."
+        },
+        {
+          "file": "illustrazioni/hollowmere-la-casa-delle-erbe.jpg",
+          "titolo": "La casa delle erbe",
+          "alt": "L'interno della casa della guaritrice: pentoloni sul fuoco, erbe appese, pagliericci."
+        },
+        {
+          "file": "illustrazioni/hollowmere-la-forgia.jpg",
+          "titolo": "La forgia",
+          "alt": "Il fabbro e il nipote all'incudine, sul lato del lago."
+        },
+        {
+          "file": "illustrazioni/hollowmere-i-pali-dei-nomi.jpg",
+          "titolo": "I pali del pontile",
+          "alt": "I pali del pontile grande, coperti di nomi incisi a coltello."
+        },
+        {
+          "file": "illustrazioni/hollowmere-casa-moor.jpg",
+          "titolo": "Casa Moor",
+          "alt": "La retaia che ripara le reti sulla soglia di casa, vicino al pontile."
+        },
+        {
+          "file": "illustrazioni/hollowmere-la-cava-e-il-pontile-la-prova-della-pietra.jpg",
+          "titolo": "La cava",
+          "alt": "La cava di pietra chiara sopra il villaggio, con gli argani e il pontile stretto sul lago."
         }
       ],
       "poi": [
