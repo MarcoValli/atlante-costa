@@ -334,6 +334,106 @@
       "mappa": null,
       "descrizione": "Terre gelide di Drizzt Do'Urden. Il capoluogo è Bryn Shander.",
       "poi": []
+    },
+    {
+      "id": "hollowmere",
+      "nome": "Hollowmere",
+      "tipo": "villaggio",
+      "coord": [
+        858,
+        588
+      ],
+      "mappa": "hollowmere",
+      "descrizione": "Villaggio di pescatori sulla riva di un lago scuro e immobile, a est di Baldur's Gate lungo la vecchia strada del lago. Case di legno su palafitte, pontili lunghi, reti stese ad asciugare e una cava di pietra chiara sopra il paese. Gli abitanti sono cortesi e tutti portano tatuaggi neri. Li incide il Custode, il santone del villaggio.",
+      "illustrazioni": [
+        {
+          "file": "illustrazioni/hollowmere.png",
+          "titolo": "Il villaggio sul lago",
+          "alt": "Case di legno su palafitte e pontili su un lago nebbioso tra colline di conifere; a sinistra una cava di pietra chiara, a destra una capanna isolata con le pareti dipinte."
+        }
+      ],
+      "poi": [
+        {
+          "nome": "La strada del lago",
+          "coord": [
+            230,
+            760
+          ],
+          "descrizione": "La vecchia strada che arriva da Baldur's Gate. Dal dosso, uscendo dal bosco, si vede per la prima volta il lago."
+        },
+        {
+          "nome": "La casa delle erbe",
+          "coord": [
+            616,
+            546
+          ],
+          "descrizione": "La casa di Maud Ferrin, la guaritrice, su una palafitta accanto al pontile grande. Vapore, lisciva, erbe appese e sei pagliericci. Qui si porta chi ha bisogno di cure."
+        },
+        {
+          "nome": "Casa Garrow",
+          "coord": [
+            503,
+            458
+          ],
+          "descrizione": "Una casa bassa vicino all'affumicatoio, dove vivono Wenna e sua madre Ada. Ospitano chi arriva al villaggio."
+        },
+        {
+          "nome": "La forgia",
+          "coord": [
+            592,
+            345
+          ],
+          "descrizione": "La forgia di Harl Dunmore, aperta sul lago. Al martello c'è il nipote Pell; Harl gli guida la mano."
+        },
+        {
+          "nome": "Il pontile grande",
+          "coord": [
+            722,
+            497
+          ],
+          "descrizione": "Il cuore del villaggio, con la campana e le barche. Sui pali di legno ci sono centinaia di nomi incisi a coltello."
+        },
+        {
+          "nome": "Casa Moor",
+          "coord": [
+            650,
+            562
+          ],
+          "descrizione": "La piccola casa di Tilde Moor, la retaia, piena di reti da riparare. Ci vive anche Rowan."
+        },
+        {
+          "nome": "La capanna del Custode",
+          "coord": [
+            756,
+            830
+          ],
+          "descrizione": "Isolata sugli scogli, con le pareti dipinte. È la casa del Custode, il santone del villaggio."
+        },
+        {
+          "nome": "La cava",
+          "coord": [
+            445,
+            215
+          ],
+          "descrizione": "La cava di pietra chiara sopra il villaggio, con gli argani di legno e un pontile stretto che entra nel lago. Ci lavora Masso, l'uomo più forte di Hollowmere."
+        },
+        {
+          "nome": "L'affumicatoio",
+          "coord": [
+            676,
+            424
+          ],
+          "descrizione": "Le anguille del lago appese a centinaia ad affumicare. Chi entra esce con l'odore addosso per un giorno."
+        },
+        {
+          "nome": "Il cimitero",
+          "coord": [
+            246,
+            512
+          ],
+          "descrizione": "Tombe basse di pietra della cava, sul dosso tra i pini."
+        }
+      ]
     }
   ]
 }
